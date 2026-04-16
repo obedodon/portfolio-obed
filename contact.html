@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - Mungwana Obed</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+
+<body class="bg-[#f3f3f3] text-black">
+    <section class="min-h-screen w-full px-1 py-2 md:px-3 md:py-4 lg:px-6 lg:py-6">
+        <div class="flex min-h-screen w-full flex-col bg-[#f7f7f7] px-5 py-5 md:px-10 md:py-8 lg:px-12 lg:py-10">
+
+            <header class="flex items-center justify-between">
+                <a href="index.html" class="text-[15px] font-bold md:text-[18px]">Mungwana Obed</a>
+
+                <nav class="flex items-center gap-4 text-[10px] md:gap-6 md:text-[12px] lg:gap-5 lg:text-[16px]">
+                    <a href="projets.html" class="underline underline-offset-2">Projets</a>
+                    <span>|</span>
+                    <a href="contact.html" class="underline underline-offset-2">Contact</a>
+                </nav>
+            </header>
+
+            <main class="flex-1">
+                <h1 class="mt-6 text-center text-[18px] font-bold md:mt-10 md:text-[22px] lg:mt-8 lg:text-[28px]">
+                    Contact
+                </h1>
+
+                <div class="mx-auto mt-5 w-full max-w-[560px] md:mt-8 lg:mt-10">
+                    <form class="grid grid-cols-2 gap-x-4 gap-y-4 md:gap-x-6 md:gap-y-5 lg:gap-x-8 lg:gap-y-6">
+                        <div>
+                            <label for="first-name"
+                                class="mb-2 block text-[10px] md:text-[11px] lg:mb-3 lg:text-[16px]">First Name</label>
+                            <input id="first-name" type="text"
+                                class="h-[22px] w-full border border-black bg-transparent px-2 outline-none md:h-[38px] lg:h-[42px]" />
+                        </div>
+
+                        <div>
+                            <label for="last-name"
+                                class="mb-2 block text-[10px] md:text-[11px] lg:mb-3 lg:text-[16px]">Last Name</label>
+                            <input id="last-name" type="text"
+                                class="h-[22px] w-full border border-black bg-transparent px-2 outline-none md:h-[38px] lg:h-[42px]" />
+                        </div>
+
+                        <div>
+                            <label for="email"
+                                class="mb-2 block text-[10px] md:text-[11px] lg:mb-3 lg:text-[16px]">Email</label>
+                            <input id="email" type="email"
+                                class="h-[22px] w-full border border-black bg-transparent px-2 outline-none md:h-[38px] lg:h-[42px]" />
+                        </div>
+
+                        <div>
+                            <label for="subject"
+                                class="mb-2 block text-[10px] md:text-[11px] lg:mb-3 lg:text-[16px]">Subject</label>
+                            <input id="subject" type="text"
+                                class="h-[22px] w-full border border-black bg-transparent px-2 outline-none md:h-[38px] lg:h-[42px]" />
+                        </div>
+
+                        <div class="col-span-2 md:col-span-1">
+                            <label for="message"
+                                class="mb-2 block text-[10px] md:text-[11px] lg:mb-3 lg:text-[16px]">Message</label>
+                            <textarea id="message"
+                                class="h-[105px] w-full resize-none border border-black bg-transparent p-2 outline-none md:h-[140px] lg:h-[140px]"></textarea>
+                        </div>
+
+                        <div class="col-span-2 flex justify-center md:col-span-1 md:items-end md:justify-start">
+                            <button type="submit"
+                                class="mt-2 flex h-[88px] w-[88px] items-center justify-center rounded-full border border-[#8a5b00] bg-[#E4A400] text-[10px] font-bold underline transition duration-300 hover:scale-105 hover:shadow-xl md:mt-0 md:h-[140px] md:w-[140px] md:text-[16px] lg:h-[145px] lg:w-[145px] lg:text-[18px]">
+                                Envoyer
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </main>
+
+            <footer class="mt-8 border-t border-[#d8d8d8] pt-4 md:mt-10 md:pt-6 lg:mt-14 lg:pt-6">
+                <div
+                    class="grid grid-cols-1 gap-6 text-center md:grid-cols-3 md:items-start md:text-left lg:grid-cols-4">
+                    <div>
+                        <h3 class="text-[12px] font-bold lg:text-[16px]">Téléphone</h3>
+                        <a href="tel:+243974472306"
+                            class="mt-2 inline-block text-[11px] underline underline-offset-2 lg:mt-6 lg:text-[16px]">
+                            +243974472306
+                        </a>
+                    </div>
+
+                    <div>
+                        <h3 class="text-[12px] font-bold lg:text-[16px]">Email</h3>
+                        <a href="mailto:obedodon4@gmail.com"
+                            class="mt-2 inline-block text-[11px] underline underline-offset-2 lg:mt-6 lg:text-[16px]">
+                            obedodon4@gmail.com
+                        </a>
+                    </div>
+
+                    <div>
+                        <h3 class="text-[12px] font-bold lg:text-[16px]">Suivez-moi</h3>
+                        <div
+                            class="mt-2 flex items-center justify-center gap-4 text-[18px] md:justify-start lg:mt-6 lg:gap-5 lg:text-[28px]">
+                            <a href="#" target="_blank" rel="noopener noreferrer"
+                                class="transition duration-300 hover:text-[#E4405F]">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/obed-mungwana-18b1173b4/" target="_blank"
+                                rel="noopener noreferrer" class="transition duration-300 hover:text-[#0A66C2]">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" target="_blank" rel="noopener noreferrer"
+                                class="transition duration-300 hover:text-black">
+                                <i class="fa-brands fa-x-twitter"></i>
+                            </a>
+                            <a href="https://wa.me/243974472306" target="_blank" rel="noopener noreferrer"
+                                class="transition duration-300 hover:text-[#25D366]">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="md:col-span-3 md:text-center lg:col-span-1 lg:text-left">
+                        <p class="text-[11px] lg:text-[16px]">©2026 By Mungwana Obed</p>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </section>
+</body>
+
+</html>
